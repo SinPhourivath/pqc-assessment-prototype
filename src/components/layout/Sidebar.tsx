@@ -40,7 +40,7 @@ export function Sidebar() {
                 {!collapsed && (
                     <div className="overflow-hidden">
                         <h1 className="truncate text-sm font-bold tracking-tight">PQC Assessment</h1>
-                        <p className="truncate text-[11px] text-muted-foreground">National Bank of Cambodia</p>
+                        <p className="truncate text-[11px] text-muted-foreground">Prototype</p>
                     </div>
                 )}
             </div>
