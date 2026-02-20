@@ -7,6 +7,7 @@ const pageTitles: Record<string, { title: string; description: string }> = {
     '/': { title: 'Dashboard', description: 'Overview of PQC SDK assessment status' },
     '/performance': { title: 'Performance Benchmarking', description: 'Execution times, memory usage, and overhead analysis' },
     '/security': { title: 'Security Validation', description: 'NIST/FIPS test vector validation and compliance' },
+    '/tls-inspection': { title: 'TLS Inspection', description: 'Analyze TLS handshake parameters and post-quantum readiness' },
     '/correctness': { title: 'Correctness Checking', description: 'Integration, regression, and error handling tests' },
     '/settings': { title: 'Settings', description: 'Thresholds, scheduling, and configuration' },
 };

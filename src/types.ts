@@ -149,3 +149,21 @@ export interface ThresholdConfig {
     maxMemoryKb: number;
     regressionThresholdPercent: number;
 }
+
+// ─── TLS Handshake Inspection ─────────────────────────────────────
+export type TlsInspectionStatus = 'success' | 'error' | 'pending' | 'inspecting';
+
+export interface TlsInspectionResult {
+    url: string;
+    tlsVersion: string;
+    cipherSuite: string;
+    keyExchangeAlgorithm: string;
+    signatureAlgorithm: string;
+    certificateIssuer: string;
+    certificateExpiry: string;
+    isPqcSupported: boolean;
+    pqcMechanism: string | null;
+    inspectedAt: string;
+    status: TlsInspectionStatus;
+    errorMessage?: string;
+}

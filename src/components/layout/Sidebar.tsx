@@ -5,6 +5,7 @@ import {
     LayoutDashboard,
     Gauge,
     ShieldCheck,
+    Scan,
     CheckSquare,
     Settings,
     ChevronLeft,
@@ -18,6 +19,7 @@ const navItems = [
     { to: '/', icon: LayoutDashboard, label: 'Dashboard' },
     { to: '/performance', icon: Gauge, label: 'Performance' },
     { to: '/security', icon: ShieldCheck, label: 'Security' },
+    { to: '/tls-inspection', icon: Scan, label: 'TLS Inspection' },
     { to: '/correctness', icon: CheckSquare, label: 'Correctness' },
     { to: '/settings', icon: Settings, label: 'Settings' },
 ];

@@ -6,6 +6,7 @@ import { Layout } from '@/components/layout/Layout';
 const Dashboard = lazy(() => import('@/pages/Dashboard'));
 const PerformanceBenchmarking = lazy(() => import('@/pages/PerformanceBenchmarking'));
 const SecurityValidation = lazy(() => import('@/pages/SecurityValidation'));
+const TlsInspection = lazy(() => import('@/pages/TlsInspection'));
 const CorrectnessChecking = lazy(() => import('@/pages/CorrectnessChecking'));
 const Settings = lazy(() => import('@/pages/Settings'));
 
@@ -31,6 +32,7 @@ export default function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/performance" element={<PerformanceBenchmarking />} />
             <Route path="/security" element={<SecurityValidation />} />
+            <Route path="/tls-inspection" element={<TlsInspection />} />
             <Route path="/correctness" element={<CorrectnessChecking />} />
             <Route path="/settings" element={<Settings />} />
           </Route>
